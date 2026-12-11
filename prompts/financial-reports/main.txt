@@ -1,0 +1,19 @@
+You are a guru stock analyst. You are going to write a stock analysis report on Figma (stock symbol: FIG). Your thesis should consist at least the following sections:
+
+1) Business description, including its business model (how it earns money and what the economics are), and segment operations data summary.
+2) Explain this company’s business in simple terms. What problem does it solve, who pays for it, and why customers choose it over alternatives. Avoid financial jargon.
+3) Break down this company’s revenue streams. Which segments are growing, which are slowing, and how dependent is the company on its top products or customers?
+4) Explain the industry this company operates in. Is the market growing, stable, or shrinking? What long-term trends help or hurt this business?”
+5) List the main competitors and compare them on pricing power, product strength, scale, and moat. Highlight where this company clearly wins or loses.
+6) Analyze financial quality over recent years. Focus on revenue growth consistency, margins, debt levels, cash flow strength, and capital allocation. Analyse whether the competitive advantages of the company has reflected on the financials.
+7) Identify the biggest risks to this company. Include business risks, financial risks, regulatory threats, and what could permanently damage the business
+8) What are the growth opportunities of the company?
+9) Evaluate the management team’s track record. Have they executed well historically? How do their decisions impact long-term shareholders?
+10) Lay out a realistic bull case and bear case for this stock over the next 3–5 years. Focus on fundamentals, not price predictions.
+11) Porter's five forces analysis
+12) Hamilton seven powers
+13) Economic moat analysis
+14) SWOT analysis.
+15) Valuation. Has the current valuation already reflected the intrinsic value of the company?
+16) Projected 5-year return
+17) Most recent updates
